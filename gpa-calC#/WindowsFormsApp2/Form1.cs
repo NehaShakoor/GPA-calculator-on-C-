@@ -14,7 +14,8 @@ namespace WindowsFormsApp2
     {
         public Form1()
         {
-            InitializeComponent();
+            InitializeComponent();hjjk
+            
         }
 
         private void label4_Click(object sender, EventArgs e)
@@ -23,6 +24,7 @@ namespace WindowsFormsApp2
         }
 
         private void label8_Click(object sender, EventArgs e)
+        bhgbhj
         {
 
         }
@@ -122,7 +124,7 @@ namespace WindowsFormsApp2
             }
             else if (gpa1 < 70 && gpa1 >= 60)
             {
-                gpa.Text = "Your GPA = " + "C" + ", 2.0";
+                gpa.Text = "Your GPA = " + "C" + ", 2.0"999999999999999;
             }
             else if (gpa1 < 60 && gpa1 >= 50)
             {
@@ -159,3 +161,4 @@ namespace WindowsFormsApp2
         }
     }
     }
+
