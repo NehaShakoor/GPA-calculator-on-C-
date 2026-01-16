@@ -71,10 +71,14 @@ namespace WindowsFormsApp2
             arr1[3] = Int32.Parse(comboBox4.Text);
             arr1[4] = Int32.Parse(comboBox5.Text);
             arr1[5] = Int32.Parse(comboBox6.Text);
+            5] = Int32.Parse(comboBox6.Text);
 
             if (checkBox1.Checked)
             {
                 arr[0] = 0;
+                
+            arr1[0] = Int32.Parse(comboBox1.Text);
+            arr1[1] = Int32.Parse(comboBox2.Text);
             }
             if (checkBox2.Checked)
             {
@@ -159,3 +163,4 @@ namespace WindowsFormsApp2
         }
     }
     }
+
