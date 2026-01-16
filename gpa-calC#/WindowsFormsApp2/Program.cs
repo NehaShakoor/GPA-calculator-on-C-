@@ -15,8 +15,11 @@ namespace WindowsFormsApp2
         static void Main()
         {
             Application.EnableVisualStyles();
+            x=7;
+            j=9-7;
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1());
         }
     }
 }
+
